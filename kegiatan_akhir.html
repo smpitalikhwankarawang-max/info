@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline Kegiatan Akhir Kelas IX | SMP IT AL-IKHWAN</title>
+<style>
+:root{--green:#123c32;--green2:#176b52;--mint:#dff6e9;--gold:#f4cf72;--ink:#172b25;--muted:#687a73;--line:#dce8e2;--bg:#f4f8f6;--white:#fff;--blue:#eaf4ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1050px;margin:32px auto;padding:0 18px}.hero{background:linear-gradient(135deg,#10392f,#1d6a51);color:#fff;border-radius:22px;padding:30px;position:relative;overflow:hidden;box-shadow:0 14px 35px #123c3220}
+.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff25;border-radius:50%;right:-70px;top:-100px;box-shadow:0 0 0 28px #ffffff0b,0 0 0 58px #ffffff08}
+.eyebrow{display:inline-block;background:#c9f5dc;color:#15543f;border-radius:99px;padding:5px 12px;font-size:11px;font-weight:800;letter-spacing:.08em}
+.hero h1{font-size:clamp(25px,4vw,39px);line-height:1.12;margin:18px 0 8px;max-width:700px;letter-spacing:-.03em}.school{font-size:19px;font-weight:800;color:#c7f0da}.sub{color:#e0eee7;margin-top:8px}
+.hero-foot{display:flex;gap:10px;align-items:center;border-top:1px solid #ffffff30;margin-top:22px;padding-top:16px;color:#e0eee7;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:18px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px}.stat strong{display:block;font-size:27px;line-height:1.2}.stat span{color:var(--muted);font-size:12px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;margin:16px 0;box-shadow:0 5px 18px #173d2b08}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.search{flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:11px;font:inherit;outline:none}.search:focus{border-color:var(--green2);box-shadow:0 0 0 3px #176b5215}
+select,.btn{border:1px solid var(--line);border-radius:11px;padding:11px 14px;background:#fff;color:var(--ink);font:inherit;cursor:pointer}.btn.primary{background:var(--green);color:#fff;border-color:var(--green)}.btn:hover{filter:brightness(.97)}
+.toolbar-meta{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:12px;margin-top:12px}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0 16px}.section-title h2{font-size:19px;margin:0}.section-title small{color:var(--muted)}
+.timeline{position:relative;padding-left:26px}.timeline:before{content:"";position:absolute;left:8px;top:7px;bottom:12px;width:2px;background:var(--line)}
+.event{position:relative;padding:0 0 22px 12px}.event:before{content:"";position:absolute;left:-23px;top:5px;width:12px;height:12px;border:3px solid #fff;background:#20ad7b;border-radius:50%;box-shadow:0 0 0 2px #20ad7b}
+.event:last-child{padding-bottom:2px}.event-card{border:1px solid var(--line);border-radius:14px;padding:15px 16px;background:#fff;transition:.2s}.event-card:hover{border-color:#a8d8c1;transform:translateY(-1px);box-shadow:0 8px 20px #123c3210}
+.event-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.date{font-size:13px;font-weight:750;color:var(--green2)}.tag{font-size:11px;font-weight:750;padding:4px 9px;border-radius:99px;background:var(--mint);color:#176346}.tag.grad{background:#fff2cf;color:#7c5a0a}.event h3{font-size:16px;margin:9px 0 0}
+.event.highlight .event-card{background:linear-gradient(110deg,#123c32,#1b654d);border-color:#123c32;color:#fff}.event.highlight:before{background:var(--gold);box-shadow:0 0 0 2px var(--gold)}.event.highlight .date{color:#ffe39a}.event.highlight .tag{background:#ffedbd;color:#6b4d05}.event.highlight h3{font-size:19px}.event.highlight .note{color:#e3f1e9}
+.note{font-size:12px;color:var(--muted);margin-top:8px}
+.empty{text-align:center;padding:35px;color:var(--muted)}
+.footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:600px){.wrap{margin:14px auto;padding:0 12px}.hero{padding:23px 20px;border-radius:17px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:23px}.panel{padding:15px}.toolbar-meta{align-items:flex-start;flex-direction:column}.event-card{padding:13px}}
+@media print{body{background:#fff}.wrap{max-width:none;margin:0;padding:0}.hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}.panel,.stat{box-shadow:none}.toolbar,.toolbar-meta .reset{display:none}.event-card,.event.highlight{break-inside:avoid}.footer{padding-bottom:0}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+  <span class="eyebrow">KALENDER AKADEMIK · SEMESTER GENAP</span>
+  <h1>Timeline Kegiatan Akhir Kelas IX</h1>
+  <div class="school">SMP IT AL-IKHWAN</div>
+  <div class="sub">Tahun Pelajaran 2026/2027 · Januari – Juni 2027</div>
+  <div class="hero-foot">📅 &nbsp; Rangkaian agenda asesmen, ujian, hingga pengumuman kelulusan</div>
+</header>
+
+<section class="stats" aria-label="Ringkasan agenda">
+  <div class="stat"><strong>09</strong><span>Total agenda</span></div>
+  <div class="stat"><strong>08</strong><span>Asesmen / ujian</span></div>
+  <div class="stat"><strong style="color:#176b52">01</strong><span>Agenda kelulusan</span></div>
+</section>
+
+<section class="panel">
+  <div class="section-title"><h2>Jelajahi agenda</h2><small id="count">Menampilkan 9 dari 9 agenda</small></div>
+  <div class="toolbar">
+    <input class="search" id="search" type="search" placeholder="Cari nama kegiatan atau tanggal…" aria-label="Cari agenda">
+    <select id="filter" aria-label="Filter kategori">
+      <option value="all">Semua kategori</option>
+      <option value="exam">Asesmen / Ujian</option>
+      <option value="grad">Kelulusan</option>
+    </select>
+    <button class="btn" id="reset">Reset</button>
+    <button class="btn primary" id="print">Cetak / Simpan PDF</button>
+  </div>
+  <div class="toolbar-meta"><span>Gunakan pencarian atau filter untuk menemukan agenda.</span><span>Semua tanggal mengikuti jadwal yang diberikan.</span></div>
+</section>
+
+<section class="panel">
+  <div class="section-title"><h2>Linimasa kegiatan</h2><small>Urut berdasarkan tanggal</small></div>
+  <div class="timeline" id="timeline" aria-live="polite"></div>
+  <div class="empty" id="empty" hidden>Tidak ada agenda yang cocok dengan pencarian.</div>
+</section>
+
+<footer class="footer">SMP IT AL-IKHWAN · Tahun Pelajaran 2026/2027</footer>
+</main>
+<script>
+const events = [
+ {date:"25–29 Januari 2027",searchDate:"25 jan 2027 29 jan 2027",name:"Ujian Praktek Kelas IX",category:"exam"},
+ {date:"1–4 Februari 2027",searchDate:"1 feb 2027 4 feb 2027",name:"Simulasi TKA Jenjang SMP Tahun 2027",category:"exam"},
+ {date:"15–18 Februari 2027",searchDate:"15 feb 2027 18 feb 2027",name:"Geladi Bersih TKA Jenjang SMP Tahun 2027",category:"exam"},
+ {date:"29 Maret – 1 April 2027",searchDate:"29 mar 2027 1 apr 2027",name:"Pelaksanaan TKA Jenjang SMP Tahun 2027",category:"exam"},
+ {date:"12–16 April 2027",searchDate:"12 apr 2027 16 apr 2027",name:"Penilaian Sumatif Tengah Semester Genap",category:"exam"},
+ {date:"26–29 April 2027",searchDate:"26 apr 2027 29 apr 2027",name:"Try Out Kelas IX",category:"exam"},
+ {date:"10–14 Mei 2027",searchDate:"10 mei 2027 14 mei 2027",name:"Asesmen Akhir Jenjang / Ujian Sekolah Kelas IX",category:"exam"},
+ {date:"18–19 Mei 2027",searchDate:"18 mei 2027 19 mei 2027",name:"Ujian Berkah Center Kelas IX",category:"exam"},
+ {date:"2 Juni 2027",searchDate:"2 juni 2027",name:"Pengumuman Kelulusan Kelas IX",category:"grad",highlight:true}
+];
+const timeline=document.getElementById("timeline"), search=document.getElementById("search"), filter=document.getElementById("filter"), count=document.getElementById("count"), empty=document.getElementById("empty");
+function render(){
+ const q=search.value.trim().toLocaleLowerCase("id");
+ const shown=events.filter(e=>(filter.value==="all"||filter.value===e.category)&&(!q||(e.name+" "+e.date+" "+e.searchDate).toLocaleLowerCase("id").includes(q)));
+ timeline.innerHTML=shown.map((e,i)=>`<article class="event ${e.highlight?"highlight":""}">
+  <div class="event-card">
+   <div class="event-top"><span class="date">● &nbsp;${e.date}</span><span class="tag ${e.category==="grad"?"grad":""}">${e.category==="grad"?"Kelulusan":"Asesmen / Ujian"}</span></div>
+   <h3>${e.name}</h3>
+   ${e.highlight?'<div class="note">Agenda puncak rangkaian kegiatan akhir kelas IX.</div>':''}
+  </div>
+ </article>`).join("");
+ count.textContent=`Menampilkan ${shown.length} dari ${events.length} agenda`;
+ empty.hidden=shown.length!==0;
+ timeline.hidden=shown.length===0;
+}
+search.addEventListener("input",render);filter.addEventListener("change",render);
+document.getElementById("reset").addEventListener("click",()=>{search.value="";filter.value="all";render()});
+document.getElementById("print").addEventListener("click",()=>window.print());
+render();
+</script>
+</body>
+</html>
